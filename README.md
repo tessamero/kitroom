@@ -6,10 +6,15 @@ track equipment, issue it to employees, handle internal support requests and sha
 > **Security notice: this application is intentionally vulnerable.**
 >
 > Kitroom was written as a sample target for application security testing and education. It contains
-> deliberate security weaknesses throughout the codebase. It must only be run locally, in an isolated
-> environment you control. **Never deploy it to production, never expose it to the internet or a shared
-> network, and never enter real credentials or real data into it.** All organisations, people, equipment
-> and documents in the seed data are fictional.
+> deliberate security weaknesses throughout the codebase. **Never deploy it to production, never expose it
+> to the internet or a shared network, and never enter real credentials or real data into it.** All
+> organisations, people, equipment and documents in the seed data are fictional.
+
+## Using this repository
+
+This repository is a sample target for static application security testing (SAST) and software composition
+analysis (SCA) tools such as Checkmarx. Scan it, then review the source files here alongside the scan
+results. You do not need to install dependencies or run the application to do this.
 
 ## What it does
 
@@ -33,8 +38,6 @@ track equipment, issue it to employees, handle internal support requests and sha
 | Backend  | Node.js, Express, TypeScript                                       |
 | Database | SQLite through Node's built-in `node:sqlite` module, SQL migrations |
 | Tests    | Node's built-in test runner (`node:test`) with `tsx`               |
-
-Kitroom needs **Node.js 22.13 or newer**. There are no native modules to compile.
 
 ## Repository layout
 
@@ -61,70 +64,17 @@ kitroom/
 │   │   └── pages/         Application pages
 │   └── index.html
 ├── .env.example
+├── LICENSE
+├── package.json
 └── README.md
 ```
 
-## Running it locally
+## Running it (optional)
 
-```bash
-# 1. Install dependencies
-npm run install:all
-
-# 2. Create the database and load the fictional seed data
-npm run setup
-
-# 3. Start the API (http://127.0.0.1:4000)
-npm run dev:backend
-
-# 4. In a second terminal, start the web interface (http://127.0.0.1:5173)
-npm run dev:frontend
-```
-
-Both servers bind to `127.0.0.1` by default. The API prints a warning banner on start-up and creates the
-database automatically if it does not exist. Run `npm run setup` again at any time to reset everything to
-the original seed data.
-
-### Demo accounts
-
-Every seeded account uses the password `kitroom-demo`.
-
-| Organisation            | Role          | Email                                 |
-| ----------------------- | ------------- | ------------------------------------- |
-| Harbourline Freight     | Administrator | `priya.raman@harbourline.example`     |
-| Harbourline Freight     | Service desk  | `tomas.keller@harbourline.example`    |
-| Harbourline Freight     | Employee      | `dana.whitlock@harbourline.example`   |
-| Pinecrest Dental Group  | Administrator | `sam.okafor@pinecrestdental.example`  |
-| Pinecrest Dental Group  | Employee      | `ben.castillo@pinecrestdental.example` |
-| Lumen & Oak Architects  | Administrator | `hugo.lindqvist@lumenoak.example`     |
-
-To register a new account, use an organisation name and join code from `backend/seeds/organizations.json`.
-
-### Configuration
-
-Defaults work without any configuration. To override them, set the environment variables listed in
-`.env.example` before starting the API. Values in that file are placeholders.
-
-## Tests
-
-```bash
-npm test                              # backend and frontend tests
-npm --prefix backend run test:unit       # unit tests
-npm --prefix backend run test:api        # API integration tests
-npm --prefix backend run test:workflows  # end-to-end business workflows
-npm --prefix backend run typecheck
-```
-
-Tests run against an in-memory database and a temporary storage directory. They do not touch your local
-data and make no external network requests.
-
-## Building
-
-```bash
-npm run build
-```
-
-This compiles the API to `backend/dist` and the web interface to `frontend/dist`. The build output is for
-local inspection only.
+Running the application is not needed to review scan results. If you do want to run it, use Node.js 22.13
+or newer on an isolated machine: `npm run install:all`, `npm run setup`, then `npm run dev:backend` and
+`npm run dev:frontend`. Both servers bind to `127.0.0.1`. Every seeded account uses the password
+`kitroom-demo`; see `backend/seeds/users.json`.
 
 ## Security testing disclaimer
 
