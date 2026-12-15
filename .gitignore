@@ -11,3 +11,4 @@ backend/storage/*
 *.sqlite
 *.sqlite-journal
 *.zip
+.DS_Store

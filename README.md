@@ -149,5 +149,5 @@ no responsibility for misuse.
 
 ## Licence
 
-No licence has been selected for this repository yet. The licence decision is pending approval by the
-repository owner.
+Kitroom is released under the [MIT Licence](LICENSE). The licence covers reuse of the code for security
+testing and education; it does not make the code safe to deploy. See the security testing disclaimer above.
