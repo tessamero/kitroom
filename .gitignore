@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+*.log
+logs/
+.env
+.env.local
+backend/data/
+backend/storage/*
+!backend/storage/.gitkeep
+*.sqlite
+*.sqlite-journal
+*.zip

@@ -1,0 +1,6 @@
+[
+  { "key": "ticket_created", "subject": "We received your request: ${ticket.subject}", "body": "Hello ${user.name},\n\nYour request #${ticket.id} has been logged with ${ticket.priority} priority. We will be in touch shortly." },
+  { "key": "ticket_resolved", "subject": "Resolved: ${ticket.subject}", "body": "Hello ${user.name},\n\nRequest #${ticket.id} has been marked as resolved. Reply within five days if the problem returns." },
+  { "key": "asset_assigned", "subject": "Equipment assigned: ${asset.name}", "body": "Hello ${user.name},\n\n${asset.name} (${asset.tag}) has been assigned to you. Please review the acceptable use policy." },
+  { "key": "asset_return_reminder", "subject": "Reminder: please return ${asset.tag}", "body": "Hello ${user.name},\n\n${asset.name} (${asset.tag}) is due back on ${asset.dueDate}." }
+]

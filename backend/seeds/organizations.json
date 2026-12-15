@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Harbourline Freight", "slug": "harbourline", "plan": "business", "join_code": "HARBOUR-JOIN-2026",
+    "support_email": "it-desk@harbourline.example",
+    "departments": [
+      { "name": "IT Services", "cost_center": "HL-100" },
+      { "name": "Dispatch", "cost_center": "HL-210" },
+      { "name": "Finance", "cost_center": "HL-300" },
+      { "name": "Warehouse Operations", "cost_center": "HL-420" }
+    ]
+  },
+  {
+    "name": "Pinecrest Dental Group", "slug": "pinecrest", "plan": "standard", "join_code": "PINECREST-JOIN-2026",
+    "support_email": "helpdesk@pinecrestdental.example",
+    "departments": [
+      { "name": "Practice Systems", "cost_center": "PD-10" },
+      { "name": "Front Office", "cost_center": "PD-20" },
+      { "name": "Clinical", "cost_center": "PD-30" }
+    ]
+  },
+  {
+    "name": "Lumen & Oak Architects", "slug": "lumen-oak", "plan": "standard", "join_code": "LUMENOAK-JOIN-2026",
+    "support_email": "studio-it@lumenoak.example",
+    "departments": [
+      { "name": "Studio IT", "cost_center": "LO-1" },
+      { "name": "Design", "cost_center": "LO-2" },
+      { "name": "Project Delivery", "cost_center": "LO-3" }
+    ]
+  }
+]

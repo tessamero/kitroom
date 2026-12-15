@@ -1,0 +1,15 @@
+{
+  "name": "kitroom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kitroom - IT asset management and employee service desk (intentionally vulnerable sample application for local security testing)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "setup": "npm --prefix backend run db:reset",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix backend test && npm --prefix frontend test"
+  },
+  "engines": { "node": ">=22.13.0" }
+}

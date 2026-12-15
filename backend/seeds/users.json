@@ -1,0 +1,24 @@
+[
+  { "org": "harbourline", "department": "IT Services", "email": "priya.raman@harbourline.example", "full_name": "Priya Raman", "role": "admin", "title": "IT Operations Lead", "phone": "555-0101", "location": "Head Office, Floor 2" },
+  { "org": "harbourline", "department": "IT Services", "email": "tomas.keller@harbourline.example", "full_name": "Tomas Keller", "role": "manager", "title": "Service Desk Analyst", "phone": "555-0102", "location": "Head Office, Floor 2" },
+  { "org": "harbourline", "department": "Dispatch", "email": "dana.whitlock@harbourline.example", "full_name": "Dana Whitlock", "role": "employee", "title": "Dispatch Coordinator", "phone": "555-0117", "location": "Dock Office" },
+  { "org": "harbourline", "department": "Dispatch", "email": "marcus.obi@harbourline.example", "full_name": "Marcus Obi", "role": "employee", "title": "Route Planner", "phone": "555-0118", "location": "Dock Office" },
+  { "org": "harbourline", "department": "Finance", "email": "elena.petrova@harbourline.example", "full_name": "Elena Petrova", "role": "employee", "title": "Accounts Payable Specialist", "phone": "555-0131", "location": "Head Office, Floor 3" },
+  { "org": "harbourline", "department": "Finance", "email": "greg.sandoval@harbourline.example", "full_name": "Greg Sandoval", "role": "employee", "title": "Financial Controller", "phone": "555-0130", "location": "Head Office, Floor 3" },
+  { "org": "harbourline", "department": "Warehouse Operations", "email": "ines.duarte@harbourline.example", "full_name": "Ines Duarte", "role": "employee", "title": "Warehouse Supervisor", "phone": "555-0144", "location": "Warehouse B" },
+  { "org": "harbourline", "department": "Warehouse Operations", "email": "leo.fitch@harbourline.example", "full_name": "Leo Fitch", "role": "contractor", "title": "Scanner Technician (contract)", "phone": "555-0149", "location": "Warehouse B" },
+  { "org": "harbourline", "department": "Dispatch", "email": "nora.blake@harbourline.example", "full_name": "Nora Blake", "role": "employee", "title": "Dispatch Coordinator", "phone": "555-0119", "location": "Dock Office", "status": "inactive" },
+
+  { "org": "pinecrest", "department": "Practice Systems", "email": "sam.okafor@pinecrestdental.example", "full_name": "Sam Okafor", "role": "admin", "title": "Practice Systems Manager", "phone": "555-0201", "location": "Maple Street Clinic" },
+  { "org": "pinecrest", "department": "Practice Systems", "email": "julia.hart@pinecrestdental.example", "full_name": "Julia Hart", "role": "manager", "title": "IT Support Technician", "phone": "555-0202", "location": "Maple Street Clinic" },
+  { "org": "pinecrest", "department": "Front Office", "email": "ben.castillo@pinecrestdental.example", "full_name": "Ben Castillo", "role": "employee", "title": "Front Desk Coordinator", "phone": "555-0211", "location": "Riverside Clinic" },
+  { "org": "pinecrest", "department": "Front Office", "email": "amira.haddad@pinecrestdental.example", "full_name": "Amira Haddad", "role": "employee", "title": "Billing Coordinator", "phone": "555-0212", "location": "Maple Street Clinic" },
+  { "org": "pinecrest", "department": "Clinical", "email": "owen.price@pinecrestdental.example", "full_name": "Owen Price", "role": "employee", "title": "Dental Hygienist", "phone": "555-0221", "location": "Riverside Clinic" },
+  { "org": "pinecrest", "department": "Clinical", "email": "mei.tanaka@pinecrestdental.example", "full_name": "Mei Tanaka", "role": "employee", "title": "Dental Assistant", "phone": "555-0222", "location": "Maple Street Clinic" },
+
+  { "org": "lumen-oak", "department": "Studio IT", "email": "hugo.lindqvist@lumenoak.example", "full_name": "Hugo Lindqvist", "role": "admin", "title": "Studio Technology Manager", "phone": "555-0301", "location": "Studio, Level 1" },
+  { "org": "lumen-oak", "department": "Design", "email": "carmen.reyes@lumenoak.example", "full_name": "Carmen Reyes", "role": "employee", "title": "Senior Architect", "phone": "555-0311", "location": "Studio, Level 2" },
+  { "org": "lumen-oak", "department": "Design", "email": "felix.arnold@lumenoak.example", "full_name": "Felix Arnold", "role": "employee", "title": "BIM Coordinator", "phone": "555-0312", "location": "Studio, Level 2" },
+  { "org": "lumen-oak", "department": "Project Delivery", "email": "ruth.madsen@lumenoak.example", "full_name": "Ruth Madsen", "role": "manager", "title": "Delivery Lead", "phone": "555-0321", "location": "Studio, Level 1" },
+  { "org": "lumen-oak", "department": "Project Delivery", "email": "isaac.cole@lumenoak.example", "full_name": "Isaac Cole", "role": "employee", "title": "Project Coordinator", "phone": "555-0322", "location": "Studio, Level 1" }
+]
