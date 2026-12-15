@@ -126,20 +126,6 @@ npm run build
 This compiles the API to `backend/dist` and the web interface to `frontend/dist`. The build output is for
 local inspection only.
 
-## Downloading the source
-
-A versioned source archive, `kitroom-v1.0.0-source.zip`, is published alongside this repository together
-with a `kitroom-v1.0.0-source.zip.sha256` checksum file. After downloading both files into the same
-directory, verify the archive before extracting it:
-
-```bash
-sha256sum -c kitroom-v1.0.0-source.zip.sha256
-unzip kitroom-v1.0.0-source.zip
-```
-
-The archive contains source code, configuration, migrations and seed data only. It does not contain
-dependencies, build output or database files.
-
 ## Security testing disclaimer
 
 Kitroom is intentionally insecure and is provided solely for authorised, local security testing and
